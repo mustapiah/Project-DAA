@@ -1,9 +1,3 @@
--- =============================================
--- TEST CASE 3: LARGE DATASET (STRESS TEST)
--- Deskripsi: Dataset besar (30 MK) untuk menguji kecepatan eksekusi.
--- Solusi: ADA.
--- =============================================
-
 CREATE DATABASE IF NOT EXISTS jadwal_kuliah;
 USE jadwal_kuliah;
 

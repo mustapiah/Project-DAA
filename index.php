@@ -1,7 +1,5 @@
 <?php
-/**
- * Halaman Utama - Generate Jadwal & Dashboard
- */
+
 require_once 'config.php';
 require_once 'algorithm.php';
 

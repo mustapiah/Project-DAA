@@ -1,7 +1,4 @@
 <?php
-/**
- * Algoritma Backtracking untuk Penjadwalan Matakuliah
- */
 
 require_once 'config.php';
 

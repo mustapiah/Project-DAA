@@ -1,9 +1,3 @@
--- =============================================
--- TEST CASE 4: IMPOSSIBLE (NO SOLUTION)
--- Deskripsi: Jumlah matakuliah melebihi slot yang tersedia.
--- Solusi: TIDAK ADA (False). Sistem harus memberi pesan "Gagal".
--- =============================================
-
 CREATE DATABASE IF NOT EXISTS jadwal_kuliah;
 USE jadwal_kuliah;
 

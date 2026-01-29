@@ -1,9 +1,3 @@
--- =============================================
--- TEST CASE 2: TIGHT CONSTRAINTS (HARD)
--- Deskripsi: Jumlah matakuliah hampir menyamai kapasitas total slot.
--- Solusi: ADA, tapi sempit. Algoritma harus pintar mengisi celah.
--- =============================================
-
 CREATE DATABASE IF NOT EXISTS jadwal_kuliah;
 USE jadwal_kuliah;
 
@@ -43,11 +37,6 @@ INSERT INTO waktu (hari, jam_mulai, jam_selesai) VALUES
 ('Selasa', '13:00', '15:00');
 
 -- 4. Insert 10 Matakuliah
--- Total Slot Tersedia (2 Ruangan x 6 Waktu) = 12 Slot
--- Total Kebutuhan = 10 Matakuliah
--- Sisa Slot: 2 (Sangat sedikit)
--- Tantangan: Dosen D01 mengajar 4 MK, D02 mengajar 3 MK, D03 mengajar 3 MK.
--- Potensi bentrok dosen sangat tinggi.
 INSERT INTO matakuliah (kode, nama, sks, dosen_id) VALUES
 ('MK01', 'Fisika Kuantum', 3, 1),
 ('MK02', 'Mekanika', 3, 1),

@@ -1,8 +1,4 @@
 <?php
-/**
- * Konfigurasi Database
- * Pastikan XAMPP sudah running (Apache & MySQL)
- */
 
 define('DB_HOST', 'localhost');
 define('DB_USER', 'root');

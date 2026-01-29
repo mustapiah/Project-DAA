@@ -1,5 +1,4 @@
 <?php
-// Function to determine active menu
 function is_active($page) {
     $current = basename($_SERVER['PHP_SELF']);
     return $current === $page ? 'active' : '';
@@ -16,7 +15,6 @@ function is_active($page) {
     </div>
     
     <ul class="nav-menu">
-        <!-- Using index.php for "Generate Jadwal" since that's the main feature -->
         <li class="nav-item">
             <a href="index.php" class="nav-link <?php echo is_active('index.php'); ?>">
                 <span class="nav-icon">📅</span>

@@ -1,16 +1,7 @@
--- =============================================
--- Database: jadwal_kuliah
--- Dataset Real (Tanpa Kolom Kelas)
--- =============================================
-
 CREATE DATABASE IF NOT EXISTS jadwal_kuliah;
 USE jadwal_kuliah;
 
--- =============================================
--- 1. Tabel Master
--- =============================================
-
--- Tabel Dosen
+--Tabel Dosen
 CREATE TABLE dosen (
     id INT PRIMARY KEY AUTO_INCREMENT,
     kode VARCHAR(10) NOT NULL UNIQUE,
@@ -56,11 +47,7 @@ CREATE TABLE jadwal (
     UNIQUE KEY unique_matakuliah (matakuliah_id)
 );
 
--- =============================================
--- 2. Insert Data
--- =============================================
 
--- Insert Dosen (Gabungan tim teaching dimasukkan satu string)
 INSERT INTO dosen (kode, nama) VALUES
 ('DSN01', 'Dr. SAMSUL RIZAL, S.E., M.M.'),
 ('DSN02', 'Ir. IDA, S.Kom.,M.T & FAHRIM IRHAMNA RACHMAN S.KOM., M.T'),
@@ -84,24 +71,24 @@ INSERT INTO ruangan (kode, nama, kapasitas) VALUES
 ('KB3.10', 'Ruang KB 3.10', 40),
 ('KB3.9', 'Ruang KB 3.9', 40);
 
--- Insert Waktu (Slot Waktu Unik dari Gambar + Assigned)
+-- Insert Waktu 
 INSERT INTO waktu (hari, jam_mulai, jam_selesai) VALUES
 -- Senin
-('Senin', '07:30:00', '09:00:00'), -- Assigned for Empty
-('Senin', '09:00:00', '10:30:00'), -- Real
-('Senin', '13:00:00', '14:30:00'), -- Assigned for Empty
-('Senin', '15:00:00', '16:30:00'), -- Real
+('Senin', '07:30:00', '09:00:00'), 
+('Senin', '09:00:00', '10:30:00'), 
+('Senin', '13:00:00', '14:30:00'), 
+('Senin', '15:00:00', '16:30:00'), 
 -- Selasa
-('Selasa', '07:30:00', '09:00:00'), -- Real
-('Selasa', '09:00:00', '10:30:00'), -- Real
-('Selasa', '10:30:00', '12:00:00'), -- Real
-('Selasa', '13:00:00', '14:30:00'), -- Real
-('Selasa', '15:00:00', '16:30:00'), -- Assigned for Empty
+('Selasa', '07:30:00', '09:00:00'), 
+('Selasa', '09:00:00', '10:30:00'), 
+('Selasa', '10:30:00', '12:00:00'), 
+('Selasa', '13:00:00', '14:30:00'),
+('Selasa', '15:00:00', '16:30:00'), 
 -- Rabu
-('Rabu', '07:30:00', '09:00:00'), -- Real
-('Rabu', '09:00:00', '10:30:00'); -- Real
+('Rabu', '07:30:00', '09:00:00'), 
+('Rabu', '09:00:00', '10:30:00'); 
 
--- Insert Matakuliah (Tanpa Kelas)
+-- Insert Matakuliah 
 INSERT INTO matakuliah (kode, nama, sks, dosen_id) VALUES
 ('BW6042503', 'TECHNOPRENEURSHIP', 2, 1),
 ('CW6552022507', 'PEMROGRAMAN BERBASIS OBJEK', 2, 2),

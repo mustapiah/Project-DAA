@@ -1,7 +1,5 @@
 <?php
-/**
- * Halaman Data Master - Menampilkan data dosen, matakuliah, ruangan, waktu
- */
+
 require_once 'config.php';
 
 $conn = getConnection();
